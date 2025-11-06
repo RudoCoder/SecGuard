@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Enforce HTTPS only for production endpoints -->
+    <domain-config cleartextTrafficPermitted="false">
+        <!-- SecGuard production API -->
+        <domain includeSubdomains="true">api.secguard.com</domain>
+        <!-- External trusted feeds -->
+        <domain includeSubdomains="true">cve.mitre.org</domain>
+        <domain includeSubdomains="true">nvd.nist.gov</domain>
+        <domain includeSubdomains="true">threatintel.secguard.net</domain>
+
+        <!-- Trust only system CA certificates -->
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+
+    <!-- Debug-only: allow dev certificates -->
+    <debug-overrides>
+        <trust-anchors>
+            <!-- System CAs -->
+            <certificates src="system" />
+            <!-- User-added CAs (for testing only) -->
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+</network-security-config>

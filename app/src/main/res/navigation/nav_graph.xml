@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.secguard.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/alertsFragment"
+        android:name="com.example.secguard.ui.alerts.AlertsFragment"
+        android:label="Alerts" />
+
+    <fragment
+        android:id="@+id/assetsFragment"
+        android:name="com.example.secguard.ui.assets.AssetsFragment"
+        android:label="Assets" />
+
+    <fragment
+        android:id="@+id/scansFragment"
+        android:name="com.example.secguard.ui.scans.ScansFragment"
+        android:label="Scans" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.secguard.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/threatsFragment"
+        android:name="com.example.secguard.ui.threats.ThreatsFragment"
+        android:label="@string/threats"
+        tools:layout="@layout/fragment_threats"/>
+
+</navigation>

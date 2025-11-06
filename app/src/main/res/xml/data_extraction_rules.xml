@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ========= CLOUD BACKUP (Google Drive Backup) ========= -->
+    <cloud-backup>
+        <!-- ✅ Only include encrypted preferences (policies, tokens, configs) -->
+        <include domain="sharedpref" path="secguard_prefs.xml" />
+
+        <!-- ✅ Only include core database (exclude temp/cached DBs) -->
+        <include domain="database" path="secguard.db" />
+
+        <!-- Explicitly exclude anything sensitive -->
+        <exclude domain="file" path="logs/" />
+        <exclude domain="file" path="cache/" />
+        <exclude domain="external" path="exports/" />
+    </cloud-backup>
+
+    <!-- ========= DEVICE-TO-DEVICE TRANSFER (Quick Start / Cable Transfer) ========= -->
+    <device-transfer>
+        <!-- Migrate security preferences & policies -->
+        <include domain="sharedpref" path="secguard_prefs.xml" />
+
+        <!--  Migrate only the production DB, not volatile ones -->
+        <include domain="database" path="secguard.db" />
+
+        <!--  Do not transfer logs, crash dumps, or debug exports -->
+        <exclude domain="file" path="logs/" />
+        <exclude domain="file" path="debug/" />
+    </device-transfer>
+
+</data-extraction-rules>
+

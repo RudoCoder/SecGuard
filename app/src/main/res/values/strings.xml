@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SecGuard</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="alerts">Alerts</string>
+    <string name="assets">Assets</string>
+    <string name="scans">Scans</string>
+    <string name="threats">Threats</string>
+    <string name="settings">Settings</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/dashboard"/>
+    <item
+        android:id="@+id/alertsFragment"
+        android:icon="@drawable/ic_alerts"
+        android:title="@string/alerts"/>
+    <item
+        android:id="@+id/assetsFragment"
+        android:icon="@drawable/ic_assets"
+        android:title="@string/assets"/>
+    <item
+        android:id="@+id/scansFragment"
+        android:icon="@drawable/ic_scans"
+        android:title="@string/scans"/>
+
+    <item
+        android:id="@+id/navigation_threats"
+        android:icon="@drawable/ic_threats"
+        android:title="Threats"/>
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/settings"/>
+
+</menu>
